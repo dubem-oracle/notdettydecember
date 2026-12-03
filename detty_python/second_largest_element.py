@@ -8,13 +8,13 @@ def second_largest_number(numbers):
 	return number[0]	
     
 
-def public static int Largest(int [] number, int[] collection):
+def public static int Largest(int [] numbers, int[] collections):
     index = 0
-    for index in range (0, len(number):
+    for index in range (0, len(numbers):
         for count in range (0, len(collections):
-            if number[index] > collection[count]:
+            if numbers[index] > collections[count]:
 	        
-	        return collection[count]
+	        return collections[count]
             }
         ]
     
@@ -22,7 +22,7 @@ def public static int Largest(int [] number, int[] collection):
 		    
 }
 
-    return number[index];
+    return numbers[index];
 
 numbers = [6, 9, 4, 3, 8];
 collections = [2, 1, 5, 7, 4];
