@@ -6,25 +6,25 @@ public class SecondLargestElement{
 	System.out.println("The second largest number in this array is : " + Largest(numbers,collections));
 	}
 	
-	public static int Largest(int [] number){
+	public static int Largest(int [] numbers){
 	int largest = 0;
-	for (int index = 0; index< number.length; index++){
+	for (int index = 0; index< numbers.length; index++){
 		if (number[0] > number[1])
 			 return number[1];
 	}
 			return number[0];	
 	}
 
-	public static int Largest(int [] number, int[] collection){
+	public static int Largest(int [] numbers, int[] collections){
 	int index = 0;
-	for ( index = 0; index< number.length; index++){
-		for (int count = 0; count< pack.length; count++){
-		if (number[index] > collection[count])
-			 return collection[count];
+	for ( index = 0; index< numbers.length; index++){
+		for (int count = 0; count< collections.length; count++){
+		if (numbers[index] > collections[count])
+			 return collections[count];
 	  }
 				
 	}
 
-	return number[index];
+	return numbers[index];
 }
 }
