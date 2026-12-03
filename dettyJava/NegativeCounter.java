@@ -4,11 +4,11 @@ public class NegativeCounter{
 	System.out.println("The negative numbers in this array is: " + Largest(numbers));
 	}
 	
-	public static int Largest(int [] number){
+	public static int Largest(int [] numbers){
 	int count = 0;
 	
-	for (int index = 0; index< number.length; index++){
-	  if(number[index] < 0){
+	for (int index = 0; index< numbers.length; index++){
+	  if(numbers[index] < 0){
 		count+=1;
 	  }
 	}
