@@ -20,7 +20,7 @@ for ( index = 0; index< number.length; index++){
 	if (number[index] > collection[count] )
 		 return collection[count];
     }
-			
+		
 }
 return number[index];
 
