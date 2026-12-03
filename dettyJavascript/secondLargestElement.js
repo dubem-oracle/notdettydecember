@@ -6,7 +6,7 @@ console.log("The second largest number in this array is : " + Largest(numbers,co
 
 
 let largest = 0;
-for (int index = 0; index< number.length; index++){
+for (int index = 0; index< numbers.length; index++){
 	if (number[0] > number[1] )
 		 return number[1];
     }
@@ -15,12 +15,12 @@ for (int index = 0; index< number.length; index++){
 
 
 let index = 0;
-for ( index = 0; index< number.length; index++){
-	for (let count = 0; count< collection.length; count++){
-	if (number[index] > collection[count] )
-		 return collection[count];
+for ( index = 0; index< numbers.length; index++){
+	for (let count = 0; count< collections.length; count++){
+	if (numbers[index] > collections[count] )
+		 return collections[count];
     }
 		
 }
-return number[index];
+return numbers[index];
 
