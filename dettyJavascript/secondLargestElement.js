@@ -16,7 +16,7 @@ for (int index = 0; index< number.length; index++){
 
 let index = 0;
 for ( index = 0; index< number.length; index++){
-	for (let count = 0; count< pack.length; count++){
+	for (let count = 0; count< collection.length; count++){
 	if (number[index] > collection[count] )
 		 return collection[count];
     }
